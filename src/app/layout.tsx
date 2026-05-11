@@ -1,10 +1,13 @@
 import type { Metadata } from 'next'
 import '@/styles/globals.css'
 
-export const metadata: Metadata = {
-  title: "נג'את קוסמטיקס",
-  description: 'ניהול לקוחות וטיפולים',
-  icons: { icon: '/logo2.png' },
+export const metadata = {
+  title: 'יומן',
+  description: 'יומן והערות',
+  icons: {
+    icon: '/icon.png',
+    apple: '/icon.png',
+  },
 }
 
 export default function RootLayout({
